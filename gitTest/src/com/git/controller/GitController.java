@@ -7,4 +7,6 @@ public class GitController {
 	public double calc2(int a, int b) {
 		return a/b;
 	}
+	String name = "test";
+	
 }
